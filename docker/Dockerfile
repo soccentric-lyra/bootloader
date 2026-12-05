@@ -38,6 +38,9 @@ RUN apt-get update \
         picocom \
         git \
         python3 \
+        python3-pytest \
+        python3-flatbuffers \
+        build-essential \
         ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
