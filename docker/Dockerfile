@@ -39,6 +39,8 @@ RUN apt-get update \
         git \
         python3 \
         python3-pytest \
+        python3-serial \
+        python3-cryptography \
         python3-flatbuffers \
         build-essential \
         ca-certificates \
